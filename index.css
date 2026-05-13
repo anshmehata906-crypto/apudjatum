@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Cinzel:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-display: "Cinzel", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-luxury-gold: #D4AF37;
+  --color-luxury-ivory: #F8F5F2;
+  --color-luxury-black: #121212;
+  --color-luxury-wine: #722F37;
+  --color-luxury-olive: #556B2F;
+}
+
+@layer base {
+  body {
+    @apply bg-luxury-ivory text-luxury-black font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+.luxury-shadow {
+  box-shadow: 0 10px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
